@@ -1,16 +1,89 @@
-# React + Vite
+# 🎰 Lottery Game
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple **Lottery Game mini project** built using **React.js**.  
+This project demonstrates basic React concepts such as components, state management, conditional rendering, and deployment using **Vercel**.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Live Demo
 
-## React Compiler
+🔗 **Live Link:**  
+https://lotterygame-omega.vercel.app/
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 📂 GitHub Repository
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+🔗 **Git Clone URL:**
+```bash
+git clone https://github.com/bhartidhotre/Lottery-Game.git
+```
+---
+
+## 🛠️ Tech Stack
+
+- Frontend: React.js
+- Styling: CSS
+- Deployment: Vercel
+
+--- 
+
+## ✨ Features
+
+- Generate lottery ticket numbers
+- Calculate the sum of ticket numbers
+- Display a winning message when the sum matches the winning condition
+- Simple and clean user interface
+- Fully responsive design
+- Deployed and accessible online
+
+---
+
+## 📖 How the Game Works
+
+- A lottery ticket number is generated.
+- The digits of the ticket number are added together.
+- If the sum matches the predefined winning condition:
+  - 🎉 A winning message is displayed.
+- Otherwise, the user can try again by buying new ticket
+
+---
+
+## 📦 Installation & Setup
+
+Follow these steps to run the project locally:
+
+# Clone the repository
+```bash
+git clone https://github.com/bhartidhotre/Lottery-Game.git
+```
+# Navigate to the project folder
+```bash
+cd Lottery-Game
+```
+# Install dependencies
+```bash
+npm install
+```
+
+# Start the development server
+```bash
+npm start
+```
+
+---
+
+## 🎯 Learning Purpose
+
+This mini project was created to:
+- Practice React.js fundamentals
+- Understand state management
+- Learn conditional rendering
+- Gain hands-on experience with Vercel deployment
+
+---
+
+## 🙌 Author
+
+**Bharti Dhotre**
+GitHub: https://github.com/bhartidhotre
